@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Impulsa - Contacto</title>
+    <link rel="icon" type="image/png" href="../img/icono.png">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- fondo -->
+    <style>
+        body {
+            background-image: url('../img/fondo-tecnologico.png');
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            background-attachment: fixed;
+            background-color: #121212;
+        }
+
+        /* rectangulo negro transparente */
+        .contenido-caja {
+            background-color: rgba(0, 0, 0, 0.7);
+            border-radius: 15px;
+            padding: 30px;
+            backdrop-filter: blur(3px);
+        }
+    </style>
+</head>
+
+<body class="text-white position-relative">
+
+    <!-- Botón Hamburguesa -->
+    <div class="position-absolute top-0 start-0 m-3">
+        <button class="btn btn-outline-light fs-4" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuLateral" aria-controls="menuLateral">
+            <i class="bi bi-list"></i>
+        </button>
+    </div>
+
+    <!-- Menú Lateral Offcanvas -->
+    <div class="offcanvas offcanvas-start bg-dark text-white" tabindex="-1" id="menuLateral" aria-labelledby="menuLateralLabel">
+        <div class="offcanvas-header border-bottom border-secondary">
+            <h5 class="offcanvas-title text-info fw-bold" id="menuLateralLabel">
+                <i class="bi bi-code-slash"></i> Menú
+            </h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <ul class="nav flex-column gap-2 fs-5">
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="../index.html">
+                        <i class="bi bi-house me-2"></i> Inicio
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="formadetrabajo.html">
+                        <i class="bi bi-diagram-3 me-2"></i> Forma de Trabajo
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="informacion.html">
+                        <i class="bi bi-info-circle me-2"></i> Información
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="trabajosrealizados.html">
+                        <i class="bi bi-briefcase me-2"></i> Trabajos Realizados
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-info" href="contacto.html">
+                        <i class="bi bi-envelope me-2"></i> Contacto
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Contenido Principal (Contacto Directo) -->
+    <div class="container py-5 mt-4">
+        <div class="row justify-content-center">
+            <div class="col-md-8 col-lg-6">
+
+                <div class="contenido-caja text-center">
+                    <h2 class="text-info fw-bold mb-4">
+                        <i class="bi bi-person-lines-fill"></i> Contactanos
+                    </h2>#agregar formulario
+
+                    <p class="fs-5 text-white mb-4">
+                        Podés comunicarte directamente con nosotros a través de los siguientes medios:
+                    </p>
+
+                    <div class="d-flex flex-column gap-3 align-items-center">
+                        <!-- WhatsApp -->
+                        <a href="https://wa.me/5491112345678" target="_blank" class="btn btn-outline-success btn-lg w-100 text-start d-flex align-items-center justify-content-between">
+                            <span><i class="bi bi-whatsapp me-2"></i> WhatsApp</span>
+                            <span class="fs-6">+54 9 11 1234-5678</span>
+                        </a>
+
+                        <!-- Correo -->
+                        <a href="mailto:tu-email@ejemplo.com" class="btn btn-outline-info btn-lg w-100 text-start d-flex align-items-center justify-content-between">
+                            <span><i class="bi bi-envelope-fill me-2"></i> Email</span>
+                            <span class="fs-6">tu-email@ejemplo.com</span>
+                        </a>
+
+                        <!-- Teléfono -->
+                        <a href="tel:+5491112345678" class="btn btn-outline-light btn-lg w-100 text-start d-flex align-items-center justify-content-between">
+                            <span><i class="bi bi-telephone-fill me-2"></i> Teléfono</span>
+                            <span class="fs-6">+54 9 11 1234-5678</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- JS de Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

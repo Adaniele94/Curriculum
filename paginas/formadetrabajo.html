@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Impulsa - Forma de Trabajo</title>
+    <link rel="icon" type="image/png" href="../img/icono.png">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- fondo -->
+    <style>
+        body {
+            background-image: url('../img/fondo-tecnologico.png');
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            background-attachment: fixed;
+            background-color: #121212;
+        }
+
+        /* rectangulo negro transparente */
+        .contenido-caja {
+            background-color: rgba(0, 0, 0, 0.7);
+            border-radius: 15px;
+            padding: 30px;
+            backdrop-filter: blur(3px);
+        }
+    </style>
+</head>
+
+<body class="text-white position-relative">
+
+    <!-- Botón Hamburguesa -->
+    <div class="position-absolute top-0 start-0 m-3">
+        <button class="btn btn-outline-light fs-4" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuLateral" aria-controls="menuLateral">
+            <i class="bi bi-list"></i>
+        </button>
+    </div>
+
+    <!-- Menú Lateral Offcanvas -->
+    <div class="offcanvas offcanvas-start bg-dark text-white" tabindex="-1" id="menuLateral" aria-labelledby="menuLateralLabel">
+        <div class="offcanvas-header border-bottom border-secondary">
+            <h5 class="offcanvas-title text-info fw-bold" id="menuLateralLabel">
+                <i class="bi bi-code-slash"></i> Menú
+            </h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <ul class="nav flex-column gap-2 fs-5">
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="../index.html">
+                        <i class="bi bi-house me-2"></i> Inicio
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-info" href="formadetrabajo.html">
+                        <i class="bi bi-diagram-3 me-2"></i> Forma de Trabajo
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="informacion.html">
+                        <i class="bi bi-info-circle me-2"></i> Información
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="trabajosrealizados.html">
+                        <i class="bi bi-briefcase me-2"></i> Trabajos Realizados
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Contenido principal -->
+    <div class="container text-center py-5">
+
+        <div class="contenido-caja my-4">
+
+            <h1 class="text-info fw-bold">
+                <i class="bi bi-diagram-3"></i>
+                Forma de Trabajo
+            </h1>
+
+            <p class="lead mt-4 mb-0">
+                Trabajamos de manera ordenada y por etapas, para que cada proyecto
+                avance con claridad y sin sorpresas.
+            </p>
+
+        </div>
+
+        <!-- Los cuatro pasos -->
+        <div class="row justify-content-center g-4 mt-2">
+
+            <div class="col-md-6 col-lg-3">
+                <div class="contenido-caja h-100">
+                    <i class="bi bi-chat-left-text fs-1 text-info"></i>
+                    <h5 class="mt-3">1. Charla inicial</h5>
+                    <p class="mb-0">
+                        Escuchamos la idea y entendemos qué se necesita resolver.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="contenido-caja h-100">
+                    <i class="bi bi-pencil-square fs-1 text-info"></i>
+                    <h5 class="mt-3">2. Planificación</h5>
+                    <p class="mb-0">
+                        Definimos las tareas, los tiempos y las tecnologías a usar.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="contenido-caja h-100">
+                    <i class="bi bi-code-slash fs-1 text-info"></i>
+                    <h5 class="mt-3">3. Desarrollo</h5>
+                    <p class="mb-0">
+                        Programamos el proyecto mostrando avances en cada etapa.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="contenido-caja h-100">
+                    <i class="bi bi-rocket-takeoff fs-1 text-info"></i>
+                    <h5 class="mt-3">4. Entrega</h5>
+                    <p class="mb-0">
+                        Probamos todo, entregamos y acompañamos la puesta en marcha.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- JS de Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
